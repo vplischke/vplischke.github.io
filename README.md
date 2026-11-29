@@ -1,1 +1,1 @@
-Visit [https://vplischke.github.io/research/](https://vplischke.github.io/research/).
+Visit [https://vplischke.github.io/](https://vplischke.github.io/).
